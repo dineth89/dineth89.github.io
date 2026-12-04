@@ -145,6 +145,9 @@
     location.replace(REDIRECT_URL);
   }
 
+  // Preview mode: open https://dineth89.github.io/?preview to see the help page without lockdown.
+  if (location.search.indexOf("preview") !== -1) { showHelp(); return; }
+
   // Any test URL that loads = internet is available. If none load within 4s = lockdown.
   var failed = 0;
   TEST_URLS.forEach(function (u) {
