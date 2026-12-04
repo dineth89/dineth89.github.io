@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT Help - Network Restricted</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "Nirmala UI", "Iskoola Pota", Arial, sans-serif;
+    background: #f3f5f8;
+    color: #1f2933;
+    line-height: 1.6;
+  }
+  header {
+    background: #c8102e;
+    color: #fff;
+    padding: 28px 20px;
+    text-align: center;
+  }
+  header .icon { font-size: 44px; line-height: 1; }
+  header h1 { margin: 10px 0 4px; font-size: 26px; }
+  header p { margin: 0; opacity: .92; }
+  main { max-width: 820px; margin: 0 auto; padding: 24px 16px 40px; }
+  .card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 22px 24px;
+    margin-bottom: 18px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.08);
+  }
+  h2 { margin-top: 0; font-size: 20px; color: #c8102e; }
+  ol { padding-left: 22px; margin: 0; }
+  ol li { margin-bottom: 12px; }
+  .en { color: #52606d; font-size: 14px; display: block; }
+  .note {
+    border-left: 4px solid #f0a500;
+    background: #fff8e6;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-top: 10px;
+  }
+  .contact { display: flex; flex-wrap: wrap; gap: 14px; }
+  .contact div {
+    flex: 1 1 220px;
+    background: #f3f5f8;
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .contact b { display: block; font-size: 13px; color: #52606d; }
+  .contact span { font-size: 18px; font-weight: 600; }
+  footer { text-align: center; font-size: 13px; color: #7b8794; padding-bottom: 24px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="icon">&#128274;</div>
+  <h1>ඔබගේ laptop එකේ Internet සීමා කර ඇත</h1>
+  <p>Your device has network restrictions &mdash; please connect to the company VPN</p>
+</header>
+
+<main>
+
+  <div class="card">
+    <h2>මෙය සිදු වූයේ ඇයි?</h2>
+    <p>ඔබ office network එකෙන් පිටත සිටින නිසා, ආරක්ෂාව සඳහා company VPN (FortiSASE) එකට connect වන තුරු Internet භාවිතය සීමා කර ඇත.
+    <span class="en">You are outside the office network. For security, internet access is blocked until you connect to the company VPN (FortiSASE).</span></p>
+  </div>
+
+  <div class="card">
+    <h2>Internet නැවත ලබා ගන්නේ කෙසේද?</h2>
+    <ol>
+      <li>Screen එකේ පහළ දකුණු කෙළවරේ (taskbar) ඇති <b>FortiClient</b> shield icon එක click කරන්න.
+        <span class="en">Click the FortiClient shield icon in the bottom-right corner of the taskbar (system tray).</span></li>
+      <li><b>FortiSASE</b> / <b>Remote Access</b> tab එකේ ඇති <b>Connect</b> button එක click කරන්න.
+        <span class="en">On the FortiSASE / Remote Access tab, click Connect.</span></li>
+      <li>ඔබගේ company email සහ password එක ඇතුළත් කර login වන්න.
+        <span class="en">Sign in with your company email and password.</span></li>
+      <li>"Connected" ලෙස පෙන්වන තුරු තත්පර කිහිපයක් රැඳී සිටින්න. දැන් Internet සාමාන්‍ය පරිදි ක්‍රියා කරයි.
+        <span class="en">Wait a few seconds until it shows "Connected". Internet access will be restored.</span></li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>සැලකිය යුතු කරුණු</h2>
+    <div class="note">
+      <b>වැරදි password එක 3 වතාවක් ඇතුළත් කළහොත්</b>, laptop එක <b>restart</b> කරන තුරු නැවත උත්සාහ කළ නොහැක.
+      <span class="en">After 3 failed login attempts, you must restart your laptop before trying again.</span>
+    </div>
+    <div class="note">
+      <b>Hotel / Airport Wi-Fi</b> භාවිතා කරන්නේ නම්, පළමුව එම Wi-Fi login page එකෙන් login වී, ඉන්පසු FortiClient connect කරන්න.
+      <span class="en">On hotel or airport Wi-Fi, complete the Wi-Fi login page first, then connect FortiClient.</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>තවමත් ගැටලුවක්ද? IT Helpdesk අමතන්න</h2>
+    <div class="contact">
+      <div><b>Phone / දුරකථනය</b><span>+94 XX XXX XXXX</span></div>
+      <div><b>Email</b><span>helpdesk@yourcompany.lk</span></div>
+      <div><b>Hours / වේලාව</b><span>Mon&ndash;Fri, 8:30&ndash;17:30</span></div>
+    </div>
+  </div>
+
+</main>
+
+<footer>IT Department &middot; Information Security</footer>
+
+</body>
+</html>
