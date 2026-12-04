@@ -55,6 +55,14 @@
 </head>
 <body>
 
+<div id="checking" style="text-align:center;padding:80px 20px;color:#52606d;">
+  <p style="font-size:18px;">Checking connection... / සම්බන්ධතාවය පරීක්ෂා කරමින්...</p>
+</div>
+
+<noscript><style>#help{display:block !important;} #checking{display:none;}</style></noscript>
+
+<div id="help" style="display:none;">
+
 <header>
   <div class="icon">&#128274;</div>
   <h1>ඔබගේ laptop එකේ Internet සීමා කර ඇත</h1>
@@ -107,6 +115,35 @@
 </main>
 
 <footer>IT Department &middot; Information Security</footer>
+
+</div>
+
+<script>
+(function () {
+  // If a non-exempt site is reachable, the device is NOT in lockdown -> go to normal homepage.
+  // If it fails or times out, the device is in lockdown -> show the help content.
+  var REDIRECT_URL = "https://www.google.com";
+  var TEST_URL = "https://www.google.com/favicon.ico?_=" + Date.now();
+  var done = false;
+
+  function showHelp() {
+    if (done) return;
+    done = true;
+    document.getElementById("checking").style.display = "none";
+    document.getElementById("help").style.display = "block";
+  }
+
+  var img = new Image();
+  img.onload = function () {
+    if (done) return;
+    done = true;
+    location.replace(REDIRECT_URL);
+  };
+  img.onerror = showHelp;
+  setTimeout(showHelp, 4000);
+  img.src = TEST_URL;
+})();
+</script>
 
 </body>
 </html>
